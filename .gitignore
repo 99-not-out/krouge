@@ -1,0 +1,8 @@
+krouge
+sim
+src/*.o
+src/*.d
+sim.o
+sessions/
+.DS_Store
+.claude/
